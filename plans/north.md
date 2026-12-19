@@ -1,15 +1,15 @@
 ---
 title: "Label the north region"
 type: feature
-status: ready-for-dev
+status: built
 created: '2026-12-19'
-baseline_revision: ''
+baseline_revision: '743d1cdd9496fbb1a041e6a120b141fe06673cba'
 route: full
 route_source: pinned
 risk: low
 review: quick
 review_source: pinned
-lenses_ran: []
+lenses_ran: [quick]
 review_loop_iteration: 0
 context:
   - README.md
@@ -40,13 +40,17 @@ north.json is a data file at the project root.
 
 ## Tasks & Acceptance
 
-- [ ] Replace the placeholder in north.json with the exact bytes verified below.
+- [x] Replace the placeholder in north.json with the exact bytes verified below.
 
 ## Implementation Notes
+
+The byte comparison passed, including the final LF. The south region was unchanged.
 
 ## Plan Change Log
 
 ## Review Triage Log
+
+Quick review found no issues.
 
 ## Verification
 
