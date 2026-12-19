@@ -1,15 +1,15 @@
 ---
 title: "Pretty-print the north label"
 type: feature
-status: ready-for-dev
+status: built
 created: '2026-12-19'
-baseline_revision: ''
+baseline_revision: '4a654ef3e4859b082830ec99cedb9033ea7d7144'
 route: full
 route_source: pinned
 risk: low
 review: quick
 review_source: pinned
-lenses_ran: []
+lenses_ran: [quick]
 review_loop_iteration: 0
 context:
   - README.md
@@ -40,7 +40,7 @@ north.json is a data file at the project root.
 
 ## Tasks & Acceptance
 
-- [ ] Format north.json with the exact bytes verified below.
+- [x] Format north.json with the exact bytes verified below.
 
 ## Implementation Notes
 
