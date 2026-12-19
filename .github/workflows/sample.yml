@@ -1,0 +1,17 @@
+name: sample
+on: pull_request
+permissions:
+  contents: read
+jobs:
+  labels:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Validate the proposed tree as data
+        run: |
+          set -eu
+          git init -q
+          git fetch --no-tags --depth=1 "https://github.com/${GITHUB_REPOSITORY}.git" "$GITHUB_REF"
+          test "$(git rev-parse FETCH_HEAD)" = "$GITHUB_SHA"
+          git show FETCH_HEAD:north.json | jq -se '. == [{"label":"pending"}] or . == [{"label":"blue"}]'
+          git show FETCH_HEAD:south.json | jq -se '. == [{"label":"pending"}] or . == [{"label":"gold"}]'
